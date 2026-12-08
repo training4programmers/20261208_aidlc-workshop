@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="9743e5eb28043a0f"><![CDATA[
+{
+  "version": 1,
+  "title": "The four stages and their approval gates",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 48.0,
+      "text": "One change, four stages, a human approval between each",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cr",
+      "kind": "note",
+      "x": 36.0,
+      "y": 140.0,
+      "w": 108.0,
+      "h": 90.0,
+      "text": "Change request\n(issue)",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "req",
+      "kind": "rect",
+      "x": 178.0,
+      "y": 140.0,
+      "w": 140.0,
+      "h": 90.0,
+      "text": "1. Requirements",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "des",
+      "kind": "rect",
+      "x": 368.0,
+      "y": 140.0,
+      "w": 116.0,
+      "h": 90.0,
+      "text": "2. Design",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "tsk",
+      "kind": "rect",
+      "x": 534.0,
+      "y": 140.0,
+      "w": 116.0,
+      "h": 90.0,
+      "text": "3. Tasks",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "imp",
+      "kind": "rect",
+      "x": 700.0,
+      "y": 140.0,
+      "w": 140.0,
+      "h": 90.0,
+      "text": "4. Implement\none task at a time",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "pr",
+      "kind": "stadium",
+      "x": 872.0,
+      "y": 150.0,
+      "w": 100.0,
+      "h": 70.0,
+      "text": "Pull request",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "cr",
+      "to": "req",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "req",
+      "to": "des",
+      "route": "straight",
+      "label": "gate",
+      "style": {
+        "fill": null,
+        "stroke": "#d9541f",
+        "stroke_width": 2.5,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "des",
+      "to": "tsk",
+      "route": "straight",
+      "label": "gate",
+      "style": {
+        "fill": null,
+        "stroke": "#d9541f",
+        "stroke_width": 2.5,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "tsk",
+      "to": "imp",
+      "route": "straight",
+      "label": "gate",
+      "style": {
+        "fill": null,
+        "stroke": "#d9541f",
+        "stroke_width": 2.5,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "imp",
+      "to": "pr",
+      "route": "straight"
+    },
+    {
+      "type": "label",
+      "id": "a1",
+      "x": 36.0,
+      "y": 280.0,
+      "text": "What a gate is: the assistant drafts the artifact; a human reviews it, edits it, commits it, and records the approval on the change-request issue, citing the commit. Only then does the next stage start.",
+      "w": 936.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k1",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 370.0,
+      "w": 448.0,
+      "h": 56.0,
+      "text": "Kiro: requirements.md, design.md, tasks.md, then Start task",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k2",
+      "kind": "rect",
+      "x": 524.0,
+      "y": 370.0,
+      "w": 448.0,
+      "h": 56.0,
+      "text": "Spec Kit: spec.md, plan.md, tasks.md, then /speckit-implement",
+      "style": {
+        "fill": "#f0efec",
+        "stroke": "#898781",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#3a3937",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "a2",
+      "x": 36.0,
+      "y": 460.0,
+      "text": "Each change in stage 4 is read, tested, and committed before the next task begins.",
+      "w": 920.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 5
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M144 185L169 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M178 185L168 189L168 181Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M318 185L353 185" fill="none" stroke="#d9541f" stroke-width="2.5"/><path d="M368 185L351.33 191.67L351.33 178.33Z" fill="#d9541f"/><rect x="319.79" y="175.38" width="31.42" height="19.25" rx="2" fill="#ffffff"/><text x="335.5" y="189.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="335.5" dy="0">gate</tspan></text></g>
+<g id="conn3"><path d="M484 185L519 185" fill="none" stroke="#d9541f" stroke-width="2.5"/><path d="M534 185L517.33 191.67L517.33 178.33Z" fill="#d9541f"/><rect x="485.79" y="175.38" width="31.42" height="19.25" rx="2" fill="#ffffff"/><text x="501.5" y="189.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="501.5" dy="0">gate</tspan></text></g>
+<g id="conn4"><path d="M650 185L685 185" fill="none" stroke="#d9541f" stroke-width="2.5"/><path d="M700 185L683.33 191.67L683.33 178.33Z" fill="#d9541f"/><rect x="651.79" y="175.38" width="31.42" height="19.25" rx="2" fill="#ffffff"/><text x="667.5" y="189.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="667.5" dy="0">gate</tspan></text></g>
+<g id="conn5"><path d="M840 185L863 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M872 185L862 189L862 181Z" fill="#6b6a66"/></g>
+<g id="title"><text x="333.36" y="70" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="333.36" dy="0">One change, four stages, a human approval between each</tspan></text></g>
+<g id="cr"><path d="M36 140L126 140L144 158L144 230L36 230Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><path d="M126 140L126 158L144 158" fill="none" stroke="#5b6672" stroke-width="1.5"/><text x="90" y="172.75" font-family="IBM Plex Sans" font-size="14" fill="#25303a" text-anchor="middle"><tspan x="90" dy="0">Change</tspan><tspan x="90" dy="17.5">request</tspan><tspan x="90" dy="17.5">(issue)</tspan></text></g>
+<g id="req"><path d="M178 140H318V230H178Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="248" y="190.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="248" dy="0">1. Requirements</tspan></text></g>
+<g id="des"><path d="M368 140H484V230H368Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="426" y="190.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="426" dy="0">2. Design</tspan></text></g>
+<g id="tsk"><path d="M534 140H650V230H534Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="592" y="190.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="592" dy="0">3. Tasks</tspan></text></g>
+<g id="imp"><path d="M700 140H840V230H700Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="770" y="181.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#0a4d36" text-anchor="middle"><tspan x="770" dy="0">4. Implement</tspan><tspan x="770" dy="16.25">one task at a time</tspan></text></g>
+<g id="pr"><path d="M907 150H937A35 35 0 0 1 972 185V185A35 35 0 0 1 937 220H907A35 35 0 0 1 872 185V185A35 35 0 0 1 907 150Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="922" y="190.25" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="922" dy="0">Pull request</tspan></text></g>
+<g id="a1"><text x="504" y="295" font-family="IBM Plex Sans" font-size="15" fill="#1a1a1a" text-anchor="middle"><tspan x="504" dy="0">What a gate is: the assistant drafts the artifact; a human reviews it, edits it, commits it, and records the approval on the change-request</tspan><tspan x="504" dy="18.75">issue, citing the commit. Only then does the next stage start.</tspan></text></g>
+<g id="k1"><path d="M36 370H484V426H36Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="260" y="403.25" font-family="IBM Plex Sans" font-size="14" fill="#3a3937" text-anchor="middle"><tspan x="260" dy="0">Kiro: requirements.md, design.md, tasks.md, then Start task</tspan></text></g>
+<g id="k2"><path d="M524 370H972V426H524Z" fill="#f0efec" stroke="#898781" stroke-width="1.5"/><text x="748" y="403.25" font-family="IBM Plex Sans" font-size="14" fill="#3a3937" text-anchor="middle"><tspan x="748" dy="0">Spec Kit: spec.md, plan.md, tasks.md, then /speckit-implement</tspan></text></g>
+<g id="a2"><text x="496" y="474" font-family="IBM Plex Sans" font-size="14" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="496" dy="0">Each change in stage 4 is read, tested, and committed before the next task begins.</tspan></text></g>
+</g>
+</svg>

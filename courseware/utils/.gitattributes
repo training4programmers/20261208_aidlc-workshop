@@ -1,0 +1,3 @@
+# These scripts run under bash (Codespaces, Linux, macOS, Git Bash on Windows) and MUST keep LF line
+# endings on every checkout; CRLF breaks the shebang and every line ("$'\r': command not found").
+*.sh    text eol=lf

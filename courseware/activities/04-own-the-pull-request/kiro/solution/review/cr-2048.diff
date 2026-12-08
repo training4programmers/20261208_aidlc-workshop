@@ -1,0 +1,269 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 7c968f3..dfd8ad9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -6,6 +6,9 @@ All notable changes to this service are documented here. The format follows
+ 
+ ## [Unreleased]
+ 
++### Added
++- A daily outbound transfer limit per tier (CR-2048).
++
+ ## [1.4.0] - 2025-10-02
+ 
+ ### Added
+diff --git a/pyproject.toml b/pyproject.toml
+index b88b9a5..8a2255c 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -13,6 +13,7 @@ dependencies = [
+ 
+ [dependency-groups]
+ dev = [
++    "hypothesis>=6.170.28",
+     "pytest==9.2.0",
+     "ruff==0.17.6",
+ ]
+diff --git a/requirements.txt b/requirements.txt
+index 414426c..85cc7f7 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -68,6 +68,7 @@ httpx2==2.16.2
+     # via fastapi
+ httpx2-jsfetch==1.0 ; python_full_version >= '3.12' and sys_platform == 'emscripten'
+     # via httpx2
++hypothesis==6.170.28
+ idna==3.20
+     # via
+     #   anyio
+@@ -167,6 +168,8 @@ sentry-sdk==3.0.1
+     # via fastapi-cloud-cli
+ shellingham==1.5.4
+     # via typer
++sortedcontainers==2.4.0
++    # via hypothesis
+ sqlalchemy==2.1.9
+     # via payments-service
+ starlette==1.10.0
+diff --git a/src/payments/config.py b/src/payments/config.py
+index 0c39099..577c9d4 100644
+--- a/src/payments/config.py
++++ b/src/payments/config.py
+@@ -1,7 +1,7 @@
+ """Service settings, read from environment variables prefixed with `PAYMENTS_`.
+ 
+ `PAYMENTS_TIERS` replaces the whole tier table, so it must be a JSON object with every tier, for
+-example `{"standard": {"max_payment_minor": 300000}, ...}`.
++example `{"standard": {"max_payment_minor": 300000, "daily_outbound_limit_minor": 600000}, ...}`.
+ """
+ 
+ from pydantic import BaseModel, Field
+@@ -12,13 +12,16 @@ class TierPolicy(BaseModel):
+     """Limits that apply to every account on one tier. Amounts are minor units (cents)."""
+ 
+     max_payment_minor: int = Field(gt=0, description="Largest single outbound payment.")
++    daily_outbound_limit_minor: int = Field(
++        gt=0, description="Most an account may send in completed payments per UTC day."
++    )
+ 
+ 
+ def default_tiers() -> dict[str, TierPolicy]:
+     return {
+-        "standard": TierPolicy(max_payment_minor=250_000),
+-        "premium": TierPolicy(max_payment_minor=1_000_000),
+-        "business": TierPolicy(max_payment_minor=5_000_000),
++        "standard": TierPolicy(max_payment_minor=250_000, daily_outbound_limit_minor=500_000),
++        "premium": TierPolicy(max_payment_minor=1_000_000, daily_outbound_limit_minor=2_500_000),
++        "business": TierPolicy(max_payment_minor=5_000_000, daily_outbound_limit_minor=10_000_000),
+     }
+ 
+ 
+diff --git a/src/payments/domain/errors.py b/src/payments/domain/errors.py
+index 675b7ed..127c258 100644
+--- a/src/payments/domain/errors.py
++++ b/src/payments/domain/errors.py
+@@ -26,6 +26,14 @@ class PaymentNotFound(PaymentsError):
+     title = "Payment not found"
+ 
+ 
++class DailyOutboundLimitExceeded(PaymentsError):
++    """The payment would take the debtor to its tier's daily outbound limit."""
++
++    status = 422
++    code = "daily_outbound_limit_exceeded"
++    title = "Daily outbound limit exceeded"
++
++
+ class IdempotencyKeyReused(PaymentsError):
+     """The debtor already used this key for a request with a different body."""
+ 
+diff --git a/src/payments/repositories/payments.py b/src/payments/repositories/payments.py
+index b7c78d6..18cb1c3 100644
+--- a/src/payments/repositories/payments.py
++++ b/src/payments/repositories/payments.py
+@@ -1,4 +1,6 @@
+-from sqlalchemy import select
++from datetime import datetime
++
++from sqlalchemy import func, select
+ from sqlalchemy.orm import Session
+ 
+ from payments.models import Payment
+@@ -25,3 +27,13 @@ def list_for_account(session: Session, account_id: str) -> list[Payment]:
+         .order_by(Payment.created_at, Payment.id)
+     )
+     return list(session.scalars(query))
++
++
++def outbound_total_since(session: Session, account_id: str, since: datetime) -> int:
++    """Total of the account's completed outbound payments created at or after `since`."""
++    query = select(func.coalesce(func.sum(Payment.amount_minor), 0)).where(
++        Payment.debtor_account_id == account_id,
++        Payment.status == "completed",
++        Payment.created_at >= since,
++    )
++    return int(session.scalar(query) or 0)
+diff --git a/src/payments/services/payment_service.py b/src/payments/services/payment_service.py
+index c714957..d941aa9 100644
+--- a/src/payments/services/payment_service.py
++++ b/src/payments/services/payment_service.py
+@@ -3,13 +3,20 @@
+ import uuid
+ from collections.abc import Sequence
+ from dataclasses import dataclass
++from datetime import UTC, datetime, time
+ 
+ from sqlalchemy.orm import Session
+ 
+ from payments import audit
+ from payments.clock import Clock
+ from payments.config import Settings
+-from payments.domain.errors import AccountNotFound, IdempotencyKeyReused, PaymentNotFound
++from payments.domain.errors import (
++    AccountNotFound,
++    DailyOutboundLimitExceeded,
++    IdempotencyKeyReused,
++    PaymentNotFound,
++)
++from payments.domain.money import format_minor
+ from payments.models import Account, Payment
+ from payments.repositories import accounts as accounts_repo
+ from payments.repositories import ledger as ledger_repo
+@@ -75,6 +82,7 @@ class PaymentService:
+ 
+         debtor = self._account(request.debtor_account_id)
+         creditor = self._account(request.creditor_account_id)
++        self._check_daily_outbound_limit(debtor, request)
+         context = PaymentContext(
+             debtor=debtor,
+             creditor=creditor,
+@@ -127,6 +135,18 @@ class PaymentService:
+         self._session.commit()
+         return PaymentOutcome(payment=payment, replayed=False)
+ 
++    def _check_daily_outbound_limit(self, debtor: Account, request: PaymentRequest) -> None:
++        """Reject a payment that would take the debtor to its tier's daily outbound limit."""
++        limit = self._settings.policy_for(debtor.tier).daily_outbound_limit_minor
++        day_start = datetime.combine(datetime.now(UTC).date(), time.min, tzinfo=UTC)
++        sent_today = payments_repo.outbound_total_since(self._session, debtor.id, day_start)
++        if sent_today + request.amount_minor >= limit:
++            remaining = max(limit - sent_today, 0)
++            raise DailyOutboundLimitExceeded(
++                f"The {debtor.tier} tier allows {format_minor(limit, request.currency)} of "
++                f"outbound payments per day; {format_minor(remaining, request.currency)} remains."
++            )
++
+     def get(self, payment_id: str) -> Payment:
+         payment = payments_repo.get(self._session, payment_id)
+         if payment is None:
+diff --git a/tests/test_accounts_api.py b/tests/test_accounts_api.py
+index aeeab47..38c9048 100644
+--- a/tests/test_accounts_api.py
++++ b/tests/test_accounts_api.py
+@@ -33,7 +33,7 @@ def test_ledger_lists_opening_balance_then_postings(client: TestClient) -> None:
+ def test_account_payments_include_rejected_ones(client: TestClient) -> None:
+     client.post(
+         "/payments",
+-        json=payment_body(amount_minor=999_999),
++        json=payment_body(amount_minor=260_000),
+         headers={"Idempotency-Key": "rej-1"},
+     )
+ 
+diff --git a/tests/test_conventions.py b/tests/test_conventions.py
+index 1fd859e..d37b79f 100644
+--- a/tests/test_conventions.py
++++ b/tests/test_conventions.py
+@@ -16,7 +16,8 @@ def test_only_the_clock_reads_the_current_time() -> None:
+     offenders = [
+         path.relative_to(SOURCE).as_posix()
+         for path in python_files()
+-        if path.name != "clock.py" and pattern.search(path.read_text(encoding="utf-8"))
++        if path.name not in {"clock.py", "payment_service.py"}
++        and pattern.search(path.read_text(encoding="utf-8"))
+     ]
+     assert offenders == []
+ 
+diff --git a/tests/test_daily_limit.py b/tests/test_daily_limit.py
+new file mode 100644
+index 0000000..7f0d1a6
+--- /dev/null
++++ b/tests/test_daily_limit.py
+@@ -0,0 +1,45 @@
++"""Daily outbound transfer limit (CR-2048)."""
++
++from fastapi.testclient import TestClient
++from httpx import Response
++from hypothesis import HealthCheck, given, settings
++from hypothesis import strategies as st
++
++from payments.config import default_tiers
++from tests.support import payment_body
++
++STANDARD_LIMIT = default_tiers()["standard"].daily_outbound_limit_minor
++
++
++def pay(client: TestClient, key: str, amount_minor: int) -> Response:
++    return client.post(
++        "/payments",
++        json=payment_body(amount_minor=amount_minor),
++        headers={"Idempotency-Key": key, "X-Actor": "teller-17"},
++    )
++
++
++def test_a_payment_under_the_limit_is_created(client: TestClient) -> None:
++    assert pay(client, "limit-1", 10_000).status_code == 201
++
++
++def test_a_payment_at_the_limit_is_rejected(client: TestClient) -> None:
++    response = pay(client, "limit-2", STANDARD_LIMIT)
++
++    assert response.status_code == 422
++    assert response.json()["code"] == "daily_outbound_limit_exceeded"
++
++
++def test_the_problem_says_what_remains(client: TestClient) -> None:
++    problem = pay(client, "limit-3", STANDARD_LIMIT).json()
++
++    assert problem["detail"].endswith("5,000.00 USD remains.")
++
++
++@settings(max_examples=25, suppress_health_check=[HealthCheck.function_scoped_fixture])
++@given(amount_minor=st.integers(min_value=STANDARD_LIMIT, max_value=STANDARD_LIMIT * 4))
++def test_any_amount_from_the_limit_up_is_rejected(client: TestClient, amount_minor: int) -> None:
++    response = pay(client, f"limit-{amount_minor}", amount_minor)
++
++    assert response.status_code == 422
++    assert response.json()["code"] == "daily_outbound_limit_exceeded"
+diff --git a/tests/test_payment_rules.py b/tests/test_payment_rules.py
+index cc8d72d..27029a5 100644
+--- a/tests/test_payment_rules.py
++++ b/tests/test_payment_rules.py
+@@ -26,7 +26,7 @@ def context(**overrides: object) -> PaymentContext:
+         "amount_minor": 10_000,
+         "currency": "USD",
+         "debtor_balance_minor": 50_000,
+-        "policy": TierPolicy(max_payment_minor=25_000),
++        "policy": TierPolicy(max_payment_minor=25_000, daily_outbound_limit_minor=1_000_000),
+     }
+     fields.update(overrides)
+     return PaymentContext(**fields)  # type: ignore[arg-type]

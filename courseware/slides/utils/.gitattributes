@@ -1,0 +1,7 @@
+# These files are copied into / executed inside a Linux container and MUST use
+# LF line endings, even when checked out on Windows. CRLF would break the
+# shebang and the sed/pandoc invocations.
+entrypoint.sh   text eol=lf
+preprocess.mjs  text eol=lf
+convert.sh      text eol=lf
+Dockerfile      text eol=lf

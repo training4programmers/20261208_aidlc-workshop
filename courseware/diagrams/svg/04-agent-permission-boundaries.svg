@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="470ca90820564c00"><![CDATA[
+{
+  "version": 1,
+  "title": "Agent inputs, capabilities, and the permission boundary",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 36.0,
+      "text": "What an agent reads, what it can do, and what stands between",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "hin",
+      "x": 36.0,
+      "y": 96.0,
+      "text": "Inputs",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "i1",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 124.0,
+      "w": 220.0,
+      "h": 64.0,
+      "text": "Your prompt",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "i2",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 214.0,
+      "w": 220.0,
+      "h": 64.0,
+      "text": "Repository and data files\n(untrusted)",
+      "style": {
+        "fill": "#fbe3e3",
+        "stroke": "#c93434",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#7a1d1d",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "i3",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 304.0,
+      "w": 220.0,
+      "h": 64.0,
+      "text": "Issues, web pages, MCP results\n(untrusted)",
+      "style": {
+        "fill": "#fbe3e3",
+        "stroke": "#c93434",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#7a1d1d",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "ag",
+      "kind": "hexagon",
+      "x": 300.0,
+      "y": 196.0,
+      "w": 150.0,
+      "h": 100.0,
+      "text": "Agent",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 18.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "i1",
+      "to": "ag",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "i2",
+      "to": "ag",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "i3",
+      "to": "ag",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "gate",
+      "kind": "rect",
+      "x": 494.0,
+      "y": 124.0,
+      "w": 200.0,
+      "h": 244.0,
+      "text": "PERMISSION MODE\nKiro: Supervised\nCopilot: Manual\n \nPOLICY\ncommand rules\napproved MCP servers\nleast privilege",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "ag",
+      "to": "gate",
+      "route": "straight"
+    },
+    {
+      "type": "label",
+      "id": "hcap",
+      "x": 742.0,
+      "y": 96.0,
+      "text": "Capabilities",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c1",
+      "kind": "rect",
+      "x": 742.0,
+      "y": 124.0,
+      "w": 230.0,
+      "h": 64.0,
+      "text": "Edit files",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c2",
+      "kind": "rect",
+      "x": 742.0,
+      "y": 214.0,
+      "w": 230.0,
+      "h": 64.0,
+      "text": "Run commands",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c3",
+      "kind": "rect",
+      "x": 742.0,
+      "y": 304.0,
+      "w": 230.0,
+      "h": 64.0,
+      "text": "Call tools and the network",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "gate",
+      "to": "c1",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "gate",
+      "to": "c2",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "gate",
+      "to": "c3",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "rev",
+      "kind": "rect",
+      "x": 494.0,
+      "y": 420.0,
+      "w": 478.0,
+      "h": 64.0,
+      "text": "Human review of the whole diff, then a required approving review on the pull request",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "risk",
+      "kind": "note",
+      "x": 36.0,
+      "y": 420.0,
+      "w": 414.0,
+      "h": 64.0,
+      "text": "Highest risk: private data, untrusted content, and a way to send data out, in one session",
+      "style": {
+        "fill": "#fce6da",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#7a2f0f",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "foot",
+      "x": 36.0,
+      "y": 520.0,
+      "text": "Autonomous modes (Accept file changes, Approve for me, Allow all, Autopilot) remove the human from the amber gate.",
+      "w": 936.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "gate",
+      "to": "rev",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "label": "every change",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 9
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M256 156L296.05 237.91" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M300 246L292.01 238.77L299.2 235.26Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M256 246L291 246" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M300 246L290 250L290 242Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M256 336L296.05 254.09" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M300 246L299.2 256.74L292.01 253.23Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M450 246L485 246" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M494 246L484 250L484 242Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M694 246L737.76 163.94" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M742 156L740.82 166.71L733.76 162.94Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M694 246L733 246" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M742 246L732 250L732 242Z" fill="#6b6a66"/></g>
+<g id="conn7"><path d="M694 246L737.76 328.06" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M742 336L733.76 329.06L740.82 325.29Z" fill="#6b6a66"/></g>
+<g id="conn9"><path d="M594 368L724.57 416.85" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M733 420L722.23 420.24L725.04 412.75Z" fill="#6b6a66"/><rect x="617.74" y="382.8" width="83.09" height="19.25" rx="2" fill="#ffffff"/><text x="659.29" y="397.3" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="659.29" dy="0">every change</tspan></text></g>
+<g id="title"><text x="360.42" y="58" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="360.42" dy="0">What an agent reads, what it can do, and what stands between</tspan></text></g>
+<g id="hin"><text x="57.83" y="110" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#6b6a66" text-anchor="middle"><tspan x="57.83" dy="0">Inputs</tspan></text></g>
+<g id="i1"><path d="M36 124H256V188H36Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="146" y="161.25" font-family="IBM Plex Sans" font-size="14" fill="#10386b" text-anchor="middle"><tspan x="146" dy="0">Your prompt</tspan></text></g>
+<g id="i2"><path d="M36 214H256V278H36Z" fill="#fbe3e3" stroke="#c93434" stroke-width="1.5"/><text x="146" y="242.5" font-family="IBM Plex Sans" font-size="14" fill="#7a1d1d" text-anchor="middle"><tspan x="146" dy="0">Repository and data files</tspan><tspan x="146" dy="17.5">(untrusted)</tspan></text></g>
+<g id="i3"><path d="M36 304H256V368H36Z" fill="#fbe3e3" stroke="#c93434" stroke-width="1.5"/><text x="146" y="332.5" font-family="IBM Plex Sans" font-size="14" fill="#7a1d1d" text-anchor="middle"><tspan x="146" dy="0">Issues, web pages, MCP results</tspan><tspan x="146" dy="17.5">(untrusted)</tspan></text></g>
+<g id="ag"><path d="M333 196L417 196L450 246L417 296L333 296L300 246Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="375" y="252.75" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="375" dy="0">Agent</tspan></text></g>
+<g id="gate"><path d="M494 124H694V368H494Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="594" y="194" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#5c4100" text-anchor="middle"><tspan x="594" dy="0">PERMISSION MODE</tspan><tspan x="594" dy="16.25">Kiro: Supervised</tspan><tspan x="594" dy="16.25">Copilot: Manual</tspan><tspan x="594" dy="16.25"></tspan><tspan x="594" dy="16.25">POLICY</tspan><tspan x="594" dy="16.25">command rules</tspan><tspan x="594" dy="16.25">approved MCP servers</tspan><tspan x="594" dy="16.25">least privilege</tspan></text></g>
+<g id="hcap"><text x="781.31" y="110" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#6b6a66" text-anchor="middle"><tspan x="781.31" dy="0">Capabilities</tspan></text></g>
+<g id="c1"><path d="M742 124H972V188H742Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="857" y="161.25" font-family="IBM Plex Sans" font-size="14" fill="#0a4d36" text-anchor="middle"><tspan x="857" dy="0">Edit files</tspan></text></g>
+<g id="c2"><path d="M742 214H972V278H742Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="857" y="251.25" font-family="IBM Plex Sans" font-size="14" fill="#0a4d36" text-anchor="middle"><tspan x="857" dy="0">Run commands</tspan></text></g>
+<g id="c3"><path d="M742 304H972V368H742Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="857" y="341.25" font-family="IBM Plex Sans" font-size="14" fill="#0a4d36" text-anchor="middle"><tspan x="857" dy="0">Call tools and the network</tspan></text></g>
+<g id="rev"><path d="M494 420H972V484H494Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="733" y="448.5" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#1c4d1c" text-anchor="middle"><tspan x="733" dy="0">Human review of the whole diff, then a required approving review on</tspan><tspan x="733" dy="17.5">the pull request</tspan></text></g>
+<g id="risk"><path d="M36 420L435.92 420L450 434.08L450 484L36 484Z" fill="#fce6da" stroke="#d9541f" stroke-width="1.5"/><path d="M435.92 420L435.92 434.08L450 434.08" fill="none" stroke="#d9541f" stroke-width="1.5"/><text x="243" y="448.75" font-family="IBM Plex Sans" font-size="13" fill="#7a2f0f" text-anchor="middle"><tspan x="243" dy="0">Highest risk: private data, untrusted content, and a way to send</tspan><tspan x="243" dy="16.25">data out, in one session</tspan></text></g>
+<g id="foot"><text x="504" y="533" font-family="IBM Plex Sans" font-size="13" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="504" dy="0">Autonomous modes (Accept file changes, Approve for me, Allow all, Autopilot) remove the human from the amber gate.</tspan></text></g>
+</g>
+</svg>

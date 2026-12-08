@@ -1,0 +1,24 @@
+# Paths the class zip leaves out (see release.sh): the files that build, check, or deploy the course,
+# the guides for the agents that maintain it, the instructor's guides, the base apps the stage
+# folders are copied from, the decks' PowerPoint copies (their PDFs stay), and the setup guide and
+# Coordinator Checklist, which the instructor and the coordinator read on GitHub (students run
+# setup/check_setup.py in class, so it stays). One path per line,
+# from the repository root; a folder leaves out everything under it. Paths match from the root only,
+# so the lab apps' own .github folders stay in.
+.claude
+.github
+.gitattributes
+.gitignore
+AGENTS.md
+AGENTS.course.md
+CLAUDE.md
+standards
+courseware/apps
+courseware/instructor
+courseware/utils
+courseware/validations
+courseware/slides/utils
+courseware/slides/pptx
+courseware/outline/utils
+courseware/setup/SETUP-STUDENT-MACHINES.md
+courseware/setup/COORDINATOR-CHECKLIST.md

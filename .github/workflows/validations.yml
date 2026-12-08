@@ -1,0 +1,52 @@
+name: Validations
+
+on:
+  push:
+    paths:
+      - "courseware/**"
+      - "README.md"
+      - ".github/workflows/validations.yml"
+  pull_request:
+    paths:
+      - "courseware/**"
+      - "README.md"
+      - ".github/workflows/validations.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validations-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: "0.13.10"
+      - name: Integrity, links, generated PDFs, and style
+        run: >-
+          uv run --project courseware/validations pytest
+          courseware/validations/test_integrity.py
+          courseware/validations/test_links_and_style.py
+          courseware/validations/test_generated.py
+
+  build:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: "0.13.10"
+      - name: Apps and the stage-folder chain
+        run: >-
+          uv run --project courseware/validations pytest
+          courseware/validations/test_apps.py
+          courseware/validations/test_chain.py

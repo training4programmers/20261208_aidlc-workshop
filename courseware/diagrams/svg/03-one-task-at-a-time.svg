@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="2987c4f772a208fb"><![CDATA[
+{
+  "version": 1,
+  "title": "Implementing one task at a time",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 40.0,
+      "text": "One task at a time: a review and a commit for every change",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s1",
+      "kind": "rect",
+      "x": 60.0,
+      "y": 150.0,
+      "w": 240.0,
+      "h": 90.0,
+      "text": "Start one task\nKiro: Start task\nCopilot: implement only T00n",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s2",
+      "kind": "rect",
+      "x": 384.0,
+      "y": 150.0,
+      "w": 240.0,
+      "h": 90.0,
+      "text": "The assistant makes\nthat task's change",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s3",
+      "kind": "rect",
+      "x": 708.0,
+      "y": 150.0,
+      "w": 240.0,
+      "h": 90.0,
+      "text": "Read every change\naccept, reject, or steer",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s4",
+      "kind": "rect",
+      "x": 708.0,
+      "y": 340.0,
+      "w": 240.0,
+      "h": 90.0,
+      "text": "Run the tests, lint, and\nthe dependency check",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s5",
+      "kind": "rect",
+      "x": 384.0,
+      "y": 340.0,
+      "w": 240.0,
+      "h": 90.0,
+      "text": "Commit with the task ID\nand log it",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s6",
+      "kind": "stadium",
+      "x": 60.0,
+      "y": 470.0,
+      "w": 240.0,
+      "h": 70.0,
+      "text": "All tasks done: self-review\nand pull request (Module 4)",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "s1",
+      "to": "s2",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "s2",
+      "to": "s3",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "s3",
+      "to": "s4",
+      "route": "straight",
+      "label": "accepted"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "s4",
+      "to": "s5",
+      "route": "straight",
+      "label": "green"
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "s5",
+      "to": "s1",
+      "from_side": "left",
+      "to_side": "bottom",
+      "label": "next task"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "s3",
+      "to": "s2",
+      "from_side": "top",
+      "to_side": "top",
+      "label": "rejected or steered",
+      "style": {
+        "fill": null,
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "s5",
+      "to": "s6",
+      "from_side": "bottom",
+      "to_side": "right",
+      "label": "after the last task",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "note",
+      "x": 384.0,
+      "y": 538.0,
+      "text": "Not Run All Tasks, and not \"implement everything\": several tasks in one step means one large diff and no review between them.",
+      "w": 560.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 7
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M300 195L375 195" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M384 195L374 199L374 191Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M624 195L699 195" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M708 195L698 199L698 191Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M828 240L828 331" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M828 340L824 330L832 330Z" fill="#6b6a66"/><rect x="798.17" y="275.88" width="59.65" height="19.25" rx="2" fill="#ffffff"/><text x="828" y="290.38" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="828" dy="0">accepted</tspan></text></g>
+<g id="conn4"><path d="M708 385L633 385" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M624 385L634 381L634 389Z" fill="#6b6a66"/><rect x="650.89" y="375.38" width="39.23" height="19.25" rx="2" fill="#ffffff"/><text x="670.5" y="389.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="670.5" dy="0">green</tspan></text></g>
+<g id="conn5"><path d="M384 385L180 385L180 249" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M180 240L184 250L176 250Z" fill="#6b6a66"/><rect x="184.36" y="375.38" width="59.27" height="19.25" rx="2" fill="#ffffff"/><text x="214" y="389.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="214" dy="0">next task</tspan></text></g>
+<g id="conn6"><path d="M828 150L828 134L504 134L504 141" fill="none" stroke="#d9541f" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M504 150L500 140L508 140Z" fill="#d9541f"/><rect x="612.22" y="124.38" width="116.55" height="19.25" rx="2" fill="#ffffff"/><text x="670.5" y="138.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="670.5" dy="0">rejected or steered</tspan></text></g>
+<g id="conn7"><path d="M504 430L504 505L309 505" fill="none" stroke="#6b6a66" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/><path d="M300 505L310 501L310 509Z" fill="#6b6a66"/><rect x="390.09" y="495.38" width="107.83" height="19.25" rx="2" fill="#ffffff"/><text x="444" y="509.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="444" dy="0">after the last task</tspan></text></g>
+<g id="title"><text x="339.86" y="62" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="339.86" dy="0">One task at a time: a review and a commit for every change</tspan></text></g>
+<g id="s1"><path d="M60 150H300V240H60Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="180" y="183.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="180" dy="0">Start one task</tspan><tspan x="180" dy="16.25">Kiro: Start task</tspan><tspan x="180" dy="16.25">Copilot: implement only T00n</tspan></text></g>
+<g id="s2"><path d="M384 150H624V240H384Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="504" y="191.5" font-family="IBM Plex Sans" font-size="14" fill="#2a2160" text-anchor="middle"><tspan x="504" dy="0">The assistant makes</tspan><tspan x="504" dy="17.5">that task's change</tspan></text></g>
+<g id="s3"><path d="M708 150H948V240H708Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="828" y="191.5" font-family="IBM Plex Sans" font-size="14" font-weight="700" fill="#5c4100" text-anchor="middle"><tspan x="828" dy="0">Read every change</tspan><tspan x="828" dy="17.5">accept, reject, or steer</tspan></text></g>
+<g id="s4"><path d="M708 340H948V430H708Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="828" y="381.5" font-family="IBM Plex Sans" font-size="14" fill="#0a4d36" text-anchor="middle"><tspan x="828" dy="0">Run the tests, lint, and</tspan><tspan x="828" dy="17.5">the dependency check</tspan></text></g>
+<g id="s5"><path d="M384 340H624V430H384Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="504" y="381.5" font-family="IBM Plex Sans" font-size="14" fill="#1c4d1c" text-anchor="middle"><tspan x="504" dy="0">Commit with the task ID</tspan><tspan x="504" dy="17.5">and log it</tspan></text></g>
+<g id="s6"><path d="M95 470H265A35 35 0 0 1 300 505V505A35 35 0 0 1 265 540H95A35 35 0 0 1 60 505V505A35 35 0 0 1 95 470Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="180" y="501.75" font-family="IBM Plex Sans" font-size="13" fill="#25303a" text-anchor="middle"><tspan x="180" dy="0">All tasks done: self-review</tspan><tspan x="180" dy="16.25">and pull request (Module 4)</tspan></text></g>
+<g id="note"><text x="664" y="551" font-family="IBM Plex Sans" font-size="13" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="664" dy="0">Not Run All Tasks, and not "implement everything": several tasks in one step means one large diff</tspan><tspan x="664" dy="16.25">and no review between them.</tspan></text></g>
+</g>
+</svg>

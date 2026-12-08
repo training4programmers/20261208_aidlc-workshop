@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="676d17407f32046c"><![CDATA[
+{
+  "version": 1,
+  "title": "From AI-assisted to AI-driven delivery",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 40.0,
+      "text": "From AI-assisted to AI-driven delivery",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "a",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 130.0,
+      "w": 280.0,
+      "h": 60.0,
+      "text": "AI-assisted",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 17.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "b",
+      "kind": "rect",
+      "x": 364.0,
+      "y": 130.0,
+      "w": 280.0,
+      "h": 60.0,
+      "text": "AI-augmented",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 17.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c",
+      "kind": "rect",
+      "x": 692.0,
+      "y": 130.0,
+      "w": 280.0,
+      "h": 60.0,
+      "text": "AI-driven",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 17.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "a",
+      "to": "b",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "b",
+      "to": "c",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "a1",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 210.0,
+      "w": 280.0,
+      "h": 120.0,
+      "text": "The assistant suggests code as you type and answers questions.\n\nYou write the change.",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": "left",
+        "padding": 14.0
+      }
+    },
+    {
+      "type": "shape",
+      "id": "b1",
+      "kind": "rect",
+      "x": 364.0,
+      "y": 210.0,
+      "w": 280.0,
+      "h": 120.0,
+      "text": "Chat and agents carry out steps you direct: edit files, run tests.\n\nYou steer each step and review the result.",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": "left",
+        "padding": 14.0
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c1",
+      "kind": "rect",
+      "x": 692.0,
+      "y": 210.0,
+      "w": 280.0,
+      "h": 120.0,
+      "text": "Agents draft each stage from a spec: requirements, design, tasks, code.\n\nYou set the intent and approve between stages.",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": "left",
+        "padding": 14.0
+      }
+    },
+    {
+      "type": "shape",
+      "id": "here",
+      "kind": "stadium",
+      "x": 692.0,
+      "y": 352.0,
+      "w": 280.0,
+      "h": 56.0,
+      "text": "This workshop: AI-driven, with a human gate after every stage",
+      "style": {
+        "fill": "#fce6da",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#7a2f0f",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "acc",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 440.0,
+      "w": 936.0,
+      "h": 56.0,
+      "text": "At every point: the developer who opens the pull request is accountable for every line in it.",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "foot",
+      "x": 36.0,
+      "y": 520.0,
+      "text": "Further right, the assistant does more of the work, and the developer still sets the intent, approves each stage, and reviews the result.",
+      "w": 936.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 2
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M316 160L355 160" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M364 160L354 164L354 156Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M644 160L683 160" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M692 160L682 164L682 156Z" fill="#6b6a66"/></g>
+<g id="title"><text x="233.69" y="62" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="233.69" dy="0">From AI-assisted to AI-driven delivery</tspan></text></g>
+<g id="a"><path d="M36 130H316V190H36Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="176" y="166.38" font-family="IBM Plex Sans" font-size="17" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="176" dy="0">AI-assisted</tspan></text></g>
+<g id="b"><path d="M364 130H644V190H364Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="504" y="166.38" font-family="IBM Plex Sans" font-size="17" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="504" dy="0">AI-augmented</tspan></text></g>
+<g id="c"><path d="M692 130H972V190H692Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="832" y="166.38" font-family="IBM Plex Sans" font-size="17" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="832" dy="0">AI-driven</tspan></text></g>
+<g id="a1"><path d="M36 210H316V330H36Z" fill="#ffffff" stroke="#5b6672" stroke-width="1.5"/><text x="50" y="249" font-family="IBM Plex Sans" font-size="14" fill="#1a1a1a" text-anchor="start"><tspan x="50" dy="0">The assistant suggests code as you type</tspan><tspan x="50" dy="17.5">and answers questions.</tspan><tspan x="50" dy="17.5"></tspan><tspan x="50" dy="17.5">You write the change.</tspan></text></g>
+<g id="b1"><path d="M364 210H644V330H364Z" fill="#ffffff" stroke="#2a78d6" stroke-width="1.5"/><text x="378" y="240.25" font-family="IBM Plex Sans" font-size="14" fill="#1a1a1a" text-anchor="start"><tspan x="378" dy="0">Chat and agents carry out steps you</tspan><tspan x="378" dy="17.5">direct: edit files, run tests.</tspan><tspan x="378" dy="17.5"></tspan><tspan x="378" dy="17.5">You steer each step and review the</tspan><tspan x="378" dy="17.5">result.</tspan></text></g>
+<g id="c1"><path d="M692 210H972V330H692Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="706" y="240.25" font-family="IBM Plex Sans" font-size="14" fill="#1a1a1a" text-anchor="start"><tspan x="706" dy="0">Agents draft each stage from a spec:</tspan><tspan x="706" dy="17.5">requirements, design, tasks, code.</tspan><tspan x="706" dy="17.5"></tspan><tspan x="706" dy="17.5">You set the intent and approve between</tspan><tspan x="706" dy="17.5">stages.</tspan></text></g>
+<g id="here"><path d="M720 352H944A28 28 0 0 1 972 380V380A28 28 0 0 1 944 408H720A28 28 0 0 1 692 380V380A28 28 0 0 1 720 352Z" fill="#fce6da" stroke="#d9541f" stroke-width="1.5"/><text x="832" y="376.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#7a2f0f" text-anchor="middle"><tspan x="832" dy="0">This workshop: AI-driven, with a human</tspan><tspan x="832" dy="16.25">gate after every stage</tspan></text></g>
+<g id="acc"><path d="M36 440H972V496H36Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="504" y="473.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#5c4100" text-anchor="middle"><tspan x="504" dy="0">At every point: the developer who opens the pull request is accountable for every line in it.</tspan></text></g>
+<g id="foot"><text x="504" y="534" font-family="IBM Plex Sans" font-size="14" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="504" dy="0">Further right, the assistant does more of the work, and the developer still sets the intent, approves each stage, and reviews the result.</tspan></text></g>
+</g>
+</svg>

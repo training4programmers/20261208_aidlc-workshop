@@ -1,0 +1,58 @@
+######################
+# Python
+######################
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local databases written by the lab apps
+*.db
+*.sqlite3
+
+######################
+# Node (slide and outline toolchains run in containers; nothing is installed here)
+######################
+node_modules/
+
+######################
+# The customer's outline document: local reference only. The source of record is
+# courseware/outline/md/AIDLC_Workshop_Outline.md.
+######################
+courseware/outline/*.docx
+
+######################
+# IDEs and OS
+######################
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
+
+######################
+# Course review reports: written by /review-course, read and updated by /fix-course
+######################
+.claude/reviews/
+
+######################
+# Local deployment history: written by /deploy-course
+######################
+.claude/deploy/
+
+######################
+# Local demo verification: Playwright driver, run output, and screenshots
+######################
+.claude/automation/

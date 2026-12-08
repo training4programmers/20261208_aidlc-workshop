@@ -1,0 +1,12 @@
+* text=auto
+
+# Shell scripts and files executed inside the Linux build containers keep LF on every checkout.
+*.sh    text eol=lf
+*.mjs   text eol=lf
+Dockerfile text eol=lf
+
+# Binary outputs
+*.pdf   binary
+*.pptx  binary
+*.png   binary
+*.docx  binary

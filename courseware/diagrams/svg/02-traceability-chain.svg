@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="76656627ec00d119"><![CDATA[
+{
+  "version": 1,
+  "title": "The traceability chain from change request to pull request",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 40.0,
+      "text": "Traceability: every step points back to the change request",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cr",
+      "kind": "note",
+      "x": 36.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Change request\nfiled as an issue",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "req",
+      "kind": "rect",
+      "x": 173.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Requirements\nnumbered IDs",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "des",
+      "kind": "rect",
+      "x": 310.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Design\ncites the requirements",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "tsk",
+      "kind": "rect",
+      "x": 447.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Tasks\neach cites requirements",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "com",
+      "kind": "rect",
+      "x": 584.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Commits\none per task",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "pr",
+      "kind": "rect",
+      "x": 721.0,
+      "y": 140.0,
+      "w": 112.0,
+      "h": 90.0,
+      "text": "Pull request\ncloses the issue, links the spec",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "rev",
+      "kind": "stadium",
+      "x": 858.0,
+      "y": 150.0,
+      "w": 114.0,
+      "h": 70.0,
+      "text": "CI checks and\nhuman review",
+      "style": {
+        "fill": "#dff0da",
+        "stroke": "#2f8a2f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1c4d1c",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn1",
+      "from": "cr",
+      "to": "req",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn2",
+      "from": "req",
+      "to": "des",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn3",
+      "from": "des",
+      "to": "tsk",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn4",
+      "from": "tsk",
+      "to": "com",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn5",
+      "from": "com",
+      "to": "pr",
+      "route": "straight"
+    },
+    {
+      "type": "connector",
+      "id": "conn6",
+      "from": "pr",
+      "to": "rev",
+      "route": "straight"
+    },
+    {
+      "type": "shape",
+      "id": "a1",
+      "kind": "rect",
+      "x": 160.0,
+      "y": 300.0,
+      "w": 138.0,
+      "h": 64.0,
+      "text": "Approval on the issue\nat commit 3f9c2d1",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": 6.0,
+        "font": null,
+        "font_size": 12.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "a2",
+      "kind": "rect",
+      "x": 297.0,
+      "y": 400.0,
+      "w": 138.0,
+      "h": 64.0,
+      "text": "Approval on the issue\nat commit a72e5b8",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": 6.0,
+        "font": null,
+        "font_size": 12.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "a3",
+      "kind": "rect",
+      "x": 434.0,
+      "y": 300.0,
+      "w": 138.0,
+      "h": 64.0,
+      "text": "Approval on the issue\nat commit e4c1a09",
+      "style": {
+        "fill": "#fbeecf",
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": 6.0,
+        "font": null,
+        "font_size": 12.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#5c4100",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn7",
+      "from": "req",
+      "to": "a1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "end_arrow": "none",
+      "style": {
+        "fill": null,
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn8",
+      "from": "des",
+      "to": "a2",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "end_arrow": "none",
+      "style": {
+        "fill": null,
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "connector",
+      "id": "conn9",
+      "from": "tsk",
+      "to": "a3",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "end_arrow": "none",
+      "style": {
+        "fill": null,
+        "stroke": "#b07d00",
+        "stroke_width": null,
+        "dash": "dashed",
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": null,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "n1",
+      "x": 610.0,
+      "y": 300.0,
+      "text": "Who approved which version is on record: the approver's own comment cites the commit that holds the approved artifact.",
+      "w": 362.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "n2",
+      "x": 36.0,
+      "y": 510.0,
+      "text": "A reviewer can walk the chain both ways: from a line of code to its task, requirement, and change request, or from a business rule to the code and tests that implement it.",
+      "w": 936.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 14.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {
+    "conn": 9
+  }
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="conn1"><path d="M148 185L164 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M173 185L163 189L163 181Z" fill="#6b6a66"/></g>
+<g id="conn2"><path d="M285 185L301 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M310 185L300 189L300 181Z" fill="#6b6a66"/></g>
+<g id="conn3"><path d="M422 185L438 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M447 185L437 189L437 181Z" fill="#6b6a66"/></g>
+<g id="conn4"><path d="M559 185L575 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M584 185L574 189L574 181Z" fill="#6b6a66"/></g>
+<g id="conn5"><path d="M696 185L712 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M721 185L711 189L711 181Z" fill="#6b6a66"/></g>
+<g id="conn6"><path d="M833 185L849 185" fill="none" stroke="#6b6a66" stroke-width="1.5"/><path d="M858 185L848 189L848 181Z" fill="#6b6a66"/></g>
+<g id="conn7"><path d="M229 230L229 300" fill="none" stroke="#b07d00" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="conn8"><path d="M366 230L366 400" fill="none" stroke="#b07d00" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="conn9"><path d="M503 230L503 300" fill="none" stroke="#b07d00" stroke-width="1.5" stroke-dasharray="6 3.75" stroke-linecap="round"/></g>
+<g id="title"><text x="333.89" y="62" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="333.89" dy="0">Traceability: every step points back to the change request</tspan></text></g>
+<g id="cr"><path d="M36 140L130 140L148 158L148 230L36 230Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><path d="M130 140L130 158L148 158" fill="none" stroke="#5b6672" stroke-width="1.5"/><text x="92" y="173.63" font-family="IBM Plex Sans" font-size="13" fill="#25303a" text-anchor="middle"><tspan x="92" dy="0">Change request</tspan><tspan x="92" dy="16.25">filed as an</tspan><tspan x="92" dy="16.25">issue</tspan></text></g>
+<g id="req"><path d="M173 140H285V230H173Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="229" y="181.75" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="229" dy="0">Requirements</tspan><tspan x="229" dy="16.25">numbered IDs</tspan></text></g>
+<g id="des"><path d="M310 140H422V230H310Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="366" y="173.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="366" dy="0">Design</tspan><tspan x="366" dy="16.25">cites the</tspan><tspan x="366" dy="16.25">requirements</tspan></text></g>
+<g id="tsk"><path d="M447 140H559V230H447Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="503" y="173.63" font-family="IBM Plex Sans" font-size="13" fill="#10386b" text-anchor="middle"><tspan x="503" dy="0">Tasks</tspan><tspan x="503" dy="16.25">each cites</tspan><tspan x="503" dy="16.25">requirements</tspan></text></g>
+<g id="com"><path d="M584 140H696V230H584Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="640" y="181.75" font-family="IBM Plex Sans" font-size="13" fill="#0a4d36" text-anchor="middle"><tspan x="640" dy="0">Commits</tspan><tspan x="640" dy="16.25">one per task</tspan></text></g>
+<g id="pr"><path d="M721 140H833V230H721Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="777" y="165.5" font-family="IBM Plex Sans" font-size="13" fill="#2a2160" text-anchor="middle"><tspan x="777" dy="0">Pull request</tspan><tspan x="777" dy="16.25">closes the</tspan><tspan x="777" dy="16.25">issue, links the</tspan><tspan x="777" dy="16.25">spec</tspan></text></g>
+<g id="rev"><path d="M893 150H937A35 35 0 0 1 972 185V185A35 35 0 0 1 937 220H893A35 35 0 0 1 858 185V185A35 35 0 0 1 893 150Z" fill="#dff0da" stroke="#2f8a2f" stroke-width="1.5"/><text x="915" y="181.75" font-family="IBM Plex Sans" font-size="13" font-weight="700" fill="#1c4d1c" text-anchor="middle"><tspan x="915" dy="0">CI checks and</tspan><tspan x="915" dy="16.25">human review</tspan></text></g>
+<g id="a1"><path d="M166 300H292A6 6 0 0 1 298 306V358A6 6 0 0 1 292 364H166A6 6 0 0 1 160 358V306A6 6 0 0 1 166 300Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="229" y="329" font-family="IBM Plex Sans" font-size="12" fill="#5c4100" text-anchor="middle"><tspan x="229" dy="0">Approval on the issue</tspan><tspan x="229" dy="15">at commit 3f9c2d1</tspan></text></g>
+<g id="a2"><path d="M303 400H429A6 6 0 0 1 435 406V458A6 6 0 0 1 429 464H303A6 6 0 0 1 297 458V406A6 6 0 0 1 303 400Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="366" y="429" font-family="IBM Plex Sans" font-size="12" fill="#5c4100" text-anchor="middle"><tspan x="366" dy="0">Approval on the issue</tspan><tspan x="366" dy="15">at commit a72e5b8</tspan></text></g>
+<g id="a3"><path d="M440 300H566A6 6 0 0 1 572 306V358A6 6 0 0 1 566 364H440A6 6 0 0 1 434 358V306A6 6 0 0 1 440 300Z" fill="#fbeecf" stroke="#b07d00" stroke-width="1.5"/><text x="503" y="329" font-family="IBM Plex Sans" font-size="12" fill="#5c4100" text-anchor="middle"><tspan x="503" dy="0">Approval on the issue</tspan><tspan x="503" dy="15">at commit e4c1a09</tspan></text></g>
+<g id="n1"><text x="791" y="314" font-family="IBM Plex Sans" font-size="14" fill="#1a1a1a" text-anchor="middle"><tspan x="791" dy="0">Who approved which version is on record: the approver's</tspan><tspan x="791" dy="17.5">own comment cites the commit that holds the approved</tspan><tspan x="791" dy="17.5">artifact.</tspan></text></g>
+<g id="n2"><text x="504" y="524" font-family="IBM Plex Sans" font-size="14" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="504" dy="0">A reviewer can walk the chain both ways: from a line of code to its task, requirement, and change request, or from a business rule to the code and tests</tspan><tspan x="504" dy="17.5">that implement it.</tspan></text></g>
+</g>
+</svg>

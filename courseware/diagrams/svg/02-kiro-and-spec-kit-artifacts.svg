@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:db="https://cloudcontraptions.com/ns/diagram-builder/1" width="1008pt" height="612pt" viewBox="0 0 1008 612" db:version="1">
+<metadata>
+<db:model version="1" generator="diagram-builder 0.1.0" body-hash="02a911e26fa8138f"><![CDATA[
+{
+  "version": 1,
+  "title": "One method, two tools: Kiro and Spec Kit artifacts",
+  "page": {
+    "width": 1008.0,
+    "height": 612.0,
+    "margin": 36.0,
+    "background": "#ffffff"
+  },
+  "elements": [
+    {
+      "type": "label",
+      "id": "title",
+      "x": 36.0,
+      "y": 36.0,
+      "text": "One method, two tools",
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 22.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#1a1a1a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "hk",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 86.0,
+      "w": 360.0,
+      "h": 44.0,
+      "text": "Kiro",
+      "style": {
+        "fill": "#fce6da",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 16.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#7a2f0f",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "hc",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 86.0,
+      "w": 366.0,
+      "h": 44.0,
+      "text": "GitHub Copilot + Spec Kit",
+      "style": {
+        "fill": "#e6e4f6",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 16.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#2a2160",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s1",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 144.0,
+      "w": 170.0,
+      "h": 70.0,
+      "text": "Context",
+      "style": {
+        "fill": "#eceef1",
+        "stroke": "#5b6672",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#25303a",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k1",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 144.0,
+      "w": 360.0,
+      "h": 70.0,
+      "text": "Steering files in .kiro/steering/:\nproduct, tech, structure, standards",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c1",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 144.0,
+      "w": 366.0,
+      "h": 70.0,
+      "text": ".github/copilot-instructions.md\n.specify/memory/constitution.md",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s2",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 226.0,
+      "w": 170.0,
+      "h": 70.0,
+      "text": "Requirements",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k2",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 226.0,
+      "w": 360.0,
+      "h": 70.0,
+      "text": "requirements.md: user stories and EARS criteria\n(WHEN ..., THE SYSTEM SHALL ...)",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c2",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 226.0,
+      "w": 366.0,
+      "h": 70.0,
+      "text": "/speckit-specify: spec.md, then /speckit-clarify",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s3",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 308.0,
+      "w": 170.0,
+      "h": 70.0,
+      "text": "Design",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k3",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 308.0,
+      "w": 360.0,
+      "h": 70.0,
+      "text": "design.md",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c3",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 308.0,
+      "w": 366.0,
+      "h": 70.0,
+      "text": "/speckit-plan: plan.md (Constitution Check),\nresearch.md, data-model.md, contracts/",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s4",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 390.0,
+      "w": 170.0,
+      "h": 70.0,
+      "text": "Tasks",
+      "style": {
+        "fill": "#e3edfb",
+        "stroke": "#2a78d6",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#10386b",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k4",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 390.0,
+      "w": 360.0,
+      "h": 70.0,
+      "text": "tasks.md, each task citing _Requirements: x.y_",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c4",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 390.0,
+      "w": 366.0,
+      "h": 70.0,
+      "text": "/speckit-tasks: tasks.md (T001 ...), then /speckit-analyze",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "s5",
+      "kind": "rect",
+      "x": 36.0,
+      "y": 472.0,
+      "w": 170.0,
+      "h": 70.0,
+      "text": "Implement",
+      "style": {
+        "fill": "#d9f2e9",
+        "stroke": "#0f8f63",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 15.0,
+        "font_weight": 700,
+        "italic": null,
+        "text_color": "#0a4d36",
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "k5",
+      "kind": "rect",
+      "x": 226.0,
+      "y": 472.0,
+      "w": 360.0,
+      "h": 70.0,
+      "text": "Start task, one task at a time, Supervised mode",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#d9541f",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "shape",
+      "id": "c5",
+      "kind": "rect",
+      "x": 606.0,
+      "y": 472.0,
+      "w": 366.0,
+      "h": 70.0,
+      "text": "/speckit-implement \"only T00n\", Manual permissions",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#4a3aa7",
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": null,
+        "text_color": null,
+        "align": null,
+        "padding": null
+      }
+    },
+    {
+      "type": "label",
+      "id": "foot",
+      "x": 36.0,
+      "y": 560.0,
+      "text": "Folders: .kiro/specs/<name>/ and specs/NNN-<name>/. Between rows: a human reviews, commits, and records the approval.",
+      "w": 936.0,
+      "style": {
+        "fill": null,
+        "stroke": null,
+        "stroke_width": null,
+        "dash": null,
+        "opacity": null,
+        "corner_radius": null,
+        "font": null,
+        "font_size": 13.0,
+        "font_weight": null,
+        "italic": true,
+        "text_color": "#6b6a66",
+        "align": null,
+        "padding": null
+      }
+    }
+  ],
+  "next_id": {}
+}
+]]></db:model>
+</metadata>
+<!-- GENERATED BY diagram-builder. The <metadata> block above is the source of truth.
+       Edits made below this line are DISCARDED on the next diagram-builder command. -->
+<g id="db-body">
+<rect x="0" y="0" width="1008" height="612" fill="#ffffff"/>
+<g id="title"><text x="152.48" y="58" font-family="IBM Plex Sans" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle"><tspan x="152.48" dy="0">One method, two tools</tspan></text></g>
+<g id="hk"><path d="M226 86H586V130H226Z" fill="#fce6da" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="114" font-family="IBM Plex Sans" font-size="16" font-weight="700" fill="#7a2f0f" text-anchor="middle"><tspan x="406" dy="0">Kiro</tspan></text></g>
+<g id="hc"><path d="M606 86H972V130H606Z" fill="#e6e4f6" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="114" font-family="IBM Plex Sans" font-size="16" font-weight="700" fill="#2a2160" text-anchor="middle"><tspan x="789" dy="0">GitHub Copilot + Spec Kit</tspan></text></g>
+<g id="s1"><path d="M36 144H206V214H36Z" fill="#eceef1" stroke="#5b6672" stroke-width="1.5"/><text x="121" y="184.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#25303a" text-anchor="middle"><tspan x="121" dy="0">Context</tspan></text></g>
+<g id="k1"><path d="M226 144H586V214H226Z" fill="#ffffff" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="175.75" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="406" dy="0">Steering files in .kiro/steering/:</tspan><tspan x="406" dy="16.25">product, tech, structure, standards</tspan></text></g>
+<g id="c1"><path d="M606 144H972V214H606Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="175.75" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="789" dy="0">.github/copilot-instructions.md</tspan><tspan x="789" dy="16.25">.specify/memory/constitution.md</tspan></text></g>
+<g id="s2"><path d="M36 226H206V296H36Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="121" y="266.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="121" dy="0">Requirements</tspan></text></g>
+<g id="k2"><path d="M226 226H586V296H226Z" fill="#ffffff" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="257.75" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="406" dy="0">requirements.md: user stories and EARS criteria</tspan><tspan x="406" dy="16.25">(WHEN ..., THE SYSTEM SHALL ...)</tspan></text></g>
+<g id="c2"><path d="M606 226H972V296H606Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="265.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="789" dy="0">/speckit-specify: spec.md, then /speckit-clarify</tspan></text></g>
+<g id="s3"><path d="M36 308H206V378H36Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="121" y="348.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="121" dy="0">Design</tspan></text></g>
+<g id="k3"><path d="M226 308H586V378H226Z" fill="#ffffff" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="347.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="406" dy="0">design.md</tspan></text></g>
+<g id="c3"><path d="M606 308H972V378H606Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="339.75" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="789" dy="0">/speckit-plan: plan.md (Constitution Check),</tspan><tspan x="789" dy="16.25">research.md, data-model.md, contracts/</tspan></text></g>
+<g id="s4"><path d="M36 390H206V460H36Z" fill="#e3edfb" stroke="#2a78d6" stroke-width="1.5"/><text x="121" y="430.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#10386b" text-anchor="middle"><tspan x="121" dy="0">Tasks</tspan></text></g>
+<g id="k4"><path d="M226 390H586V460H226Z" fill="#ffffff" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="429.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="406" dy="0">tasks.md, each task citing _Requirements: x.y_</tspan></text></g>
+<g id="c4"><path d="M606 390H972V460H606Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="429.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="789" dy="0">/speckit-tasks: tasks.md (T001 ...), then /speckit-analyze</tspan></text></g>
+<g id="s5"><path d="M36 472H206V542H36Z" fill="#d9f2e9" stroke="#0f8f63" stroke-width="1.5"/><text x="121" y="512.63" font-family="IBM Plex Sans" font-size="15" font-weight="700" fill="#0a4d36" text-anchor="middle"><tspan x="121" dy="0">Implement</tspan></text></g>
+<g id="k5"><path d="M226 472H586V542H226Z" fill="#ffffff" stroke="#d9541f" stroke-width="1.5"/><text x="406" y="511.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="406" dy="0">Start task, one task at a time, Supervised mode</tspan></text></g>
+<g id="c5"><path d="M606 472H972V542H606Z" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/><text x="789" y="511.88" font-family="IBM Plex Sans" font-size="13" fill="#1a1a1a" text-anchor="middle"><tspan x="789" dy="0">/speckit-implement "only T00n", Manual permissions</tspan></text></g>
+<g id="foot"><text x="504" y="573" font-family="IBM Plex Sans" font-size="13" font-style="italic" fill="#6b6a66" text-anchor="middle"><tspan x="504" dy="0">Folders: .kiro/specs/&lt;name&gt;/ and specs/NNN-&lt;name&gt;/. Between rows: a human reviews, commits, and records the approval.</tspan></text></g>
+</g>
+</svg>
